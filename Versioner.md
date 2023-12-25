@@ -24,7 +24,8 @@ V0.3.0
 - [x] Spelets lifecycle och BloC baserat
 - [x] Under en turn så kan knappen bli "grå markerad"
 - [x] Add obisdian documentation to github
-- [ ] Clean up
+- [x] Clean up
+- [ ] Update of libraries
 - [ ] Release
 
 v.0.3.1
