@@ -15,6 +15,7 @@ V0.3.0
 
 ## Version todos
 V0.3.0
+
 [x] - Programmera om komponenter så att dem är child av Player
 	[x] - Unicorn
 	[x] - Waste Pile
