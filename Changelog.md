@@ -13,6 +13,9 @@ V0.3.0
 * Programmerade om spelets lifecycle och event så att dem använer BloC istället så att allt är event baserat.
 * Diverse bugfixar.
 
+V0.4.0 - 
+One of the bigger updates on the UI so far. The goal of the update is to introduce a more thoughout game where I have taken previous inputs and applied to the game. The game rules will change quite a bit but become more senseable on how to play.c
+
 ## Version todos
 V0.3.0
 - [x]  Programmera om komponenter så att dem är child av Player
@@ -28,13 +31,6 @@ V0.3.0
 - [ ] Update of libraries
 - [ ] Release
 
-v.0.3.1
-- [ ] Flytta position render logiken till respektive komponent istället för Player komponenten
-- [ ] För health/damage kort rendrera flera digit position
-- [ ] Gör en clean up på alla const width/height i StarshipShooter klassen
-- [ ] Justera positionerna på Health komponenten
-- [ ] Lägg in regions och kommentarer i koder
-
 v.0.4.0 - New and improved
 
 The goal is to make some drastic changes to the UI and gameplay to make it a bit more enjoyable and actually thoughtout game and not just something made over a weekend.
@@ -44,3 +40,9 @@ The goal is to make some drastic changes to the UI and gameplay to make it a bit
 	- [ ] At the end of a round each player should get x amount of new cards
 	- [ ] Have a max limit on the amount of cards you can have in your hand
 - [ ] Start on a new card layout
+	- [ ] Should include a description of the card
+	- [ ] Proper value indicator (damage/health)
+- [ ] Move the position rendering logic to the component onLoad/Initialization instead of Player
+- [ ] Clean up the config/const variables in StarshipShooter class
+- [ ] Adjust position of all components (Health included)
+- [ ] Clean up and comment the code
