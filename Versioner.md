@@ -35,4 +35,11 @@ v.0.3.1
 - [ ] Justera positionerna på Health komponenten
 - [ ] Lägg in regions och kommentarer i koder
 
-v.0.4
+v.0.4.0 - New and improved
+
+The goal is to make some drastic changes to the UI and gameplay to make it a bit more enjoyable and actually thoughtout game and not just something made over a weekend.
+- [ ] Rotate and move the foundation cards so they are facing the player
+	- [ ] Add some number system to them
+- [ ] Remake waste pile and stock pile into a hand
+	- [ ] At the end of a round each player should get x amount of new cards
+	- [ ] Have a max limit on the amount of cards you can have in your hand
