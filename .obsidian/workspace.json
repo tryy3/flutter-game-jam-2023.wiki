@@ -58,9 +58,19 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "d3bcfd15867d67da",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.5.3"
+              }
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -188,7 +198,7 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "e23d2489142f923c",
+  "active": "d3bcfd15867d67da",
   "lastOpenFiles": [
     "Assets/layout_idea1.png",
     "Changelog.md",
