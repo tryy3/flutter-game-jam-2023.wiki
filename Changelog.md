@@ -17,7 +17,7 @@ V0.4.0 -
 One of the bigger updates on the UI so far. The goal of the update is to introduce a more thoughout game where I have taken previous inputs and applied to the game. The game rules will change quite a bit but become more senseable on how to play.c
 
 ## Version todos
-V0.3.0
+### V0.3.0
 - [x]  Programmera om komponenter så att dem är child av Player
 	- [x] Unicorn
 	- [x] Waste Pile
@@ -31,7 +31,7 @@ V0.3.0
 - [ ] Update of libraries
 - [ ] Release
 
-v.0.4.0 - New and improved
+V0.4.0 - New and improved
 
 The goal is to make some drastic changes to the UI and gameplay to make it a bit more enjoyable and actually thoughtout game and not just something made over a weekend.
 - [x] Rotate and move the foundation cards so they are facing the player
@@ -46,3 +46,17 @@ The goal is to make some drastic changes to the UI and gameplay to make it a bit
 - [ ] Clean up the config/const variables in StarshipShooter class
 - [x] Adjust position of all components (Health included)
 - [ ] Clean up and comment the code
+
+### V0.5.0 - Gamemode
+#### Goal
+The goal of this version is to focus on PvE and singleplayer to allow more gamemode and variations. Currently the game is very heavily focused on PvP but I want this game to be more social and casual. I will still keep the PvP but wont do much focus on it.
+
+Realistically the PvP wont be effected much, the main difference between PvP and PvE is determined by who get damaged, currently no other elements will be changed.
+
+#### Tasks
+ - [ ] Add a new UI when the game is launched
+	 - [ ] There should be an option to select PvP, PvE - 2 players, PvE - 1 Player
+ - [ ] Add the PvE gamemode
+	 - [ ] Create a simple boss entity
+	 - [ ] Add some more cards that is PvE specific, for example healing teammates
+	 - [ ] 
