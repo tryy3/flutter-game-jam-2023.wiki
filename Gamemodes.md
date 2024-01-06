@@ -60,4 +60,6 @@ Or it could be that he can heal himself, for example for every turn he can both 
 ##### Lifesteal
 A boss that when attacking also steal certain amount of life from player to heal himself.
 ##### Debuffer
-A boss that can add debuffs to player, for example a player is unable to 
+A boss that can add debuffs to player, for example a player will skip the next turn/round.
+##### Multiple attacks
+Either attack multiple people or attack same/random player multiple times.
