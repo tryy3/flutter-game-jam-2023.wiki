@@ -34,15 +34,15 @@ V0.3.0
 v.0.4.0 - New and improved
 
 The goal is to make some drastic changes to the UI and gameplay to make it a bit more enjoyable and actually thoughtout game and not just something made over a weekend.
-- [ ] Rotate and move the foundation cards so they are facing the player
+- [x] Rotate and move the foundation cards so they are facing the player
 	- [ ] Add some number system to them
-- [ ] Remake waste pile and stock pile into a hand
-	- [ ] At the end of a round each player should get x amount of new cards
-	- [ ] Have a max limit on the amount of cards you can have in your hand
-- [ ] Start on a new card layout
-	- [ ] Should include a description of the card
-	- [ ] Proper value indicator (damage/health)
-- [ ] Move the position rendering logic to the component onLoad/Initialization instead of Player
+- [x] Remake waste pile and stock pile into a hand
+	- [x] At the end of a round each player should get x amount of new cards
+	- [x] Have a max limit on the amount of cards you can have in your hand
+- [x] Start on a new card layout
+	- [x] Should include a description of the card
+	- [x] Proper value indicator (damage/health)
+- [x] Move the position rendering logic to the component onLoad/Initialization instead of Player
 - [ ] Clean up the config/const variables in StarshipShooter class
-- [ ] Adjust position of all components (Health included)
+- [x] Adjust position of all components (Health included)
 - [ ] Clean up and comment the code
