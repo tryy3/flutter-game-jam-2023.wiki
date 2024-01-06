@@ -20,18 +20,6 @@
             }
           },
           {
-            "id": "d3fc8bcec53b716c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Gamemodes.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "e23d2489142f923c",
             "type": "leaf",
             "state": {
@@ -43,8 +31,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -110,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Gamemodes.md",
+                "file": "Changelog.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +114,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Gamemodes.md",
+                "file": "Changelog.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +137,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Gamemodes.md"
+                "file": "Changelog.md"
               }
             }
           }
@@ -172,10 +159,10 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "d3fc8bcec53b716c",
+  "active": "c4f52ee6d754fdf8",
   "lastOpenFiles": [
-    "Changelog.md",
     "Gamemodes.md",
+    "Changelog.md",
     "Game Loop.md",
     "Home.md",
     "Layout.md",

@@ -59,4 +59,4 @@ Realistically the PvP wont be effected much, the main difference between PvP and
  - [ ] Add the PvE gamemode
 	 - [ ] Create a simple boss entity
 	 - [ ] Add some more cards that is PvE specific, for example healing teammates
-	 - [ ] 
+ - [ ] Add events to the Information Section
