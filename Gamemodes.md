@@ -48,8 +48,16 @@ I believe adding randomization into the mix makes the game more fun but not as p
 A possibility here is to add some setting for randomization vs predictable.
 
 #### Different bosses
-Here we can just list different boss ideas.
+Here we can just list different boss ideas, this can either be a type of a boss or abilities, some ideas could be used in combination to create a boss.
 
 ##### Tanker
+A boss with a lot of health but maybe low damage.
 ##### Spawner
 A boss that can spawn multiple helpers, either overtime or in beginning.
+##### Healer
+If we have multiple bosses in one round or for example from Spawner. Then we can add a healer that can heal enemies with low health. In this situation target wont be a big issue, we can simplify it by always healing enemy with lowest health.
+Or it could be that he can heal himself, for example for every turn he can both attack and heal himself, or choose to attack or heal.
+##### Lifesteal
+A boss that when attacking also steal certain amount of life from player to heal himself.
+##### Debuffer
+A boss that can add debuffs to player, for example a player is unable to 
