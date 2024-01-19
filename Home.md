@@ -1,6 +1,7 @@
 ## Temat
 Eftersom spelet började från Game Jam så hade det varit roligt att fortsätta utforska temat, man kan skippa restriktionerna dem hade men fortsätta i samma tema.
 Så huvud temat av spelet är "Cold & Hot" så får vi se hur det går.
+hej
 
 ## Regler och funderingar
 ### Grund regler
