@@ -1,9 +1,9 @@
 # Layout Ideas
 ## First layout idea
 
-![](layout_idea1.png)
-![](Ideas-Layout-Skiss.svg)
-%%[🖋 Edit in Excalidraw](Ideas-Layout-Skiss.md)%%
+![](https://github.com/tryy3/flutter-game-jam-2023/wiki/Ideas/.attachments/layout_idea1.png)
+![](https://github.com/tryy3/flutter-game-jam-2023/wiki/Ideas/Ideas-Layout-Skiss.svg)
+<!-- %%[🖋 Edit in Excalidraw](Ideas-Layout-Skiss.md)%% -->
 
 This is a more thoughout idea on how the game layout can look like, some numbers, colours and such might change but it's a design Idea.
 ### Elements
