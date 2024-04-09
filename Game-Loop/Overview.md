@@ -35,7 +35,7 @@ Denna loop är främst event baserad där olika event förändrar game statusen.
 | InBetweenTurns             | Event mellan turns för att hantera game state |
 
 
-![](Game_Loop.excalidraw)
+![](Game-Loop.excalidraw.md)
 
 ## Process Turn
 ### Description
@@ -51,4 +51,4 @@ I PvP så är det alltid spelare 1 -> spelare 2 i en loop till ingen spelare har
 
 Det finns också funktionalitet för att reagera på en action. Exempelvis när en spelare skadar någon så ska vi uppdatera deras attribut, det kan även vara så att vi vill logga vad som har hänt och andra funktioner.
 
-![](Process_Turn.excalidraw)
+![](Process-Turn.excalidraw.md)

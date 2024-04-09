@@ -1,7 +1,7 @@
 # Layout Ideas
 ## First layout idea
 
-![[layout_idea1.png]]
+![](layout_idea1.png)
 
 This is a more thoughout idea on how the game layout can look like, some numbers, colours and such might change but it's a design Idea.
 
