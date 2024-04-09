@@ -1,4 +1,4 @@
-# Game Loop
+# Game State Engine
 ## Main loop
 ### Description
 Main loop är den övergrippande process som hanterar de olika events, state changes och dylikt som behövs för att få till ett turn based spel.
@@ -34,8 +34,8 @@ Denna loop är främst event baserad där olika event förändrar game statusen.
 | TurnEnds                   | Turn är över                                  |
 | InBetweenTurns             | Event mellan turns för att hantera game state |
 
-
-![](Game-Loop.excalidraw.md)
+![](Game-Loop.excalidraw.svg)
+%%[🖋 Edit in Excalidraw](Game-Loop.excalidraw.md)%%
 
 ## Process Turn
 ### Description
@@ -51,4 +51,5 @@ I PvP så är det alltid spelare 1 -> spelare 2 i en loop till ingen spelare har
 
 Det finns också funktionalitet för att reagera på en action. Exempelvis när en spelare skadar någon så ska vi uppdatera deras attribut, det kan även vara så att vi vill logga vad som har hänt och andra funktioner.
 
-![](Process-Turn.excalidraw.md)
+![](Process-Turn.excalidraw.svg)
+%%[🖋 Edit in Excalidraw](Process-Turn.excalidraw.md)%%

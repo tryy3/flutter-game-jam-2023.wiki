@@ -4,18 +4,34 @@
     "type": "split",
     "children": [
       {
-        "id": "e7934e1cf863437a",
+        "id": "3106d511a44639f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b6ecd137e20b6a75",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ideas/Ideas-Layout.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "e5e5829a3c5ef310",
         "type": "tabs",
         "children": [
           {
             "id": "eb1b64b7cad90f2b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "Game-Loop/Game-Loop-Overview.md",
-                "mode": "source",
-                "source": false
+                "file": "Ideas/Ideas-Layout-Skiss.md"
               }
             }
           }
@@ -85,7 +101,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Game-Loop/Game-Loop-Overview.md",
+                "file": "Ideas/Ideas-Layout-Skiss.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Game-Loop/Game-Loop-Overview.md",
+                "file": "Ideas/Ideas-Layout-Skiss.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +141,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Game-Loop/Game-Loop-Overview.md"
+                "file": "Ideas/Ideas-Layout-Skiss.md"
               }
             }
           }
@@ -152,30 +168,35 @@
   "active": "eb1b64b7cad90f2b",
   "lastOpenFiles": [
     ".git/index.lock",
-    "Game-Loop/Game-Loop.excalidraw.md",
+    "Ideas/Ideas-Layout.md",
+    "Ideas/Ideas-Layout-Skiss.svg",
+    "Ideas/Ideas-Layout-Skiss.md",
     "Game-Loop/Game-Loop-Overview.md",
-    "_Sidebar.md",
-    "Overview.md",
-    ".git/objects/a3/4362afbfa61c5aaec1c1f08066e89af34c8c79",
-    ".git/objects/a3",
-    ".git/objects/7a/38576e1c571fa19375037af078d891e43932ec",
-    ".git/objects/38/0d2dbf91928e279bbbc879a554708f36856632",
-    ".git/objects/38",
-    ".git/objects/83/18c86b357b6ddbf674ad238b8745d2781cab4b",
-    ".git/objects/74/e1cb3d76857dca57e1c7c155d9813a65e28c36",
-    ".git/objects/74/tmp_obj_qZGFIx",
-    ".git/objects/74",
-    "Home.md",
-    "Gamemodes.md",
-    "Changelog.md",
-    "Layout.md",
-    "Backend.md",
+    "Game-Loop/Game-Loop.excalidraw.md",
     "Game-Loop/Process-Turn.excalidraw.md",
+    "Game-Loop/Process-Turn.excalidraw.svg",
+    "Game-Loop/Game-Loop.excalidraw.svg",
+    "Ideas/Ideas-Layout-.svg",
+    "Ideas/Ideas-Backend.md",
+    "Ideas/Ideas-Gamemodes.md",
+    "Ideas/.attachments",
+    "_Sidebar.md",
+    "Ideas",
+    ".git/objects/ac/a584e076ea440fa4fa150a0078a25bedbc7d1c",
+    ".git/objects/90/66b82078ab4df22a113823e9f25f06bf6d5bf9",
+    ".git/objects/90",
+    ".git/objects/e6/e36f435fe8caa2e1aab66b7c7f60e8b4993b42",
+    ".git/objects/17/102cbd881aff4fa96684470d745c521f91957f",
+    ".git/objects/17",
+    ".git/objects/f1/109cbc84341bab65f024a40c6b4d569fbd79a8",
+    "Overview.md",
+    "Home.md",
+    "Changelog.md",
     "Game Loop/Overview.md",
     "Game Loop/Game_Loop.excalidraw.md",
     "Game Loop/Drawing 2024-04-09 11.37.24.excalidraw.md",
     "Untitled.canvas",
-    ".attachments/layout_idea1.png",
+    "Ideas/.attachments/layout_idea1.png",
     "Game Loop/Process_Turn.excalidraw.md",
     "Pasted image 20231227122641.png",
     "Readme.md"
