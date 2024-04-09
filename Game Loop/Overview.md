@@ -1,25 +1,10 @@
 # Game Loop
-## Loop
-Start Game -> ( Drawing cards -> ( Player 1 draw -> Player 2 draw)* repeat -> End drawing) * Repeat -> Start over
-
-## State
-Drawing Cards - Behöver bara en status att båda spelarna får dra kort
-
-Playing cards - Behöver veta senast spelade. Detta för att kunna ha en delay mellan varje spelande.
-
-## Events
-* GameStart - Vid start av spelet
-* GameOver - När någon förlorar
-* RoundStart - När en runda startas
-* TurnStart  - Vid varje turn 
-
 ## Main loop
 ### Description
 Main loop är den övergrippande process som hanterar de olika events, state changes och dylikt som behövs för att få till ett turn based spel.
 Denna loop är främst event baserad där olika event förändrar game statusen.
 
 ### Terms
-
 | Word  | Description                                                         |
 | ----- | ------------------------------------------------------------------- |
 | Game  | Från början av spelet till någon förlorar/vinner                    |
@@ -27,7 +12,6 @@ Denna loop är främst event baserad där olika event förändrar game statusen.
 | Turn  | En entity får göra en action, ex. spelare som får använda ett kort. |
 
 ### Settings/States
-
 | Setting     | Value                                      |
 | ----------- | ------------------------------------------ |
 | GameMode    | PvP / PvE                                  |
@@ -51,7 +35,7 @@ Denna loop är främst event baserad där olika event förändrar game statusen.
 | InBetweenTurns             | Event mellan turns för att hantera game state |
 
 
-![[Game_Loop.excalidraw|800]]
+![](Game_Loop.excalidraw)
 
 ## Process Turn
 ### Description
@@ -67,4 +51,4 @@ I PvP så är det alltid spelare 1 -> spelare 2 i en loop till ingen spelare har
 
 Det finns också funktionalitet för att reagera på en action. Exempelvis när en spelare skadar någon så ska vi uppdatera deras attribut, det kan även vara så att vi vill logga vad som har hänt och andra funktioner.
 
-![[Process_Turn.excalidraw|800]]
+![](Process_Turn.excalidraw)
