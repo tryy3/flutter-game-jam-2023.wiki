@@ -11,9 +11,7 @@ For example we could have a leaderboard, matchmaking (with ranks), multiplayer.
 Leaderboard of some sort will probably be the first thing I implement, it's a feature where you can start off easy and
 expand over time with more datapoints when needed.
 
-But a problem with everything being done on the client and having a leaderboard on the backend is how do you "prevent"
-cheating. Since this is a hobby project I wont be looking to make everything 100% secure, but still nice to have it
-good enough.
+But a problem with everything being done on the client and having a leaderboard on the backend is how do you "prevent" cheating. Since this is a hobby project I wont be looking to make everything 100% secure, but still nice to have it good enough.
 
 ### Solution 1 - Online mode
 One way to do this is having actions being done on the backend, so everytime things like a card being generated or 
@@ -29,11 +27,7 @@ will be based on a Deterministic alghortim.
 
 Then when we upload the score from a game we can check on the backend and verify if it was a legit score.
 
-The negative part about this is that we would need to upload all the actions done to verify that someone didn't "fake" some insane
-cards and such. Which means it could potentially be a lot of data being sent. Here I think it's best to just start somewhere, see
-what happens and minimize the data later, for example we might be able to limit the data to only player actions since everything
-could potentially be generated on the backend. On other hand if a player is lucky and play a game for several hours it could end 
-up being a lot of actions, including a lot of validation needed to be done on the backend.
+The negative part about this is that we would need to upload all the actions done to verify that someone didn't "fake" some insane cards and such. Which means it could potentially be a lot of data being sent. Here I think it's best to just start somewhere, see what happens and minimize the data later, for example we might be able to limit the data to only player actions since everything could potentially be generated on the backend. On other hand if a player is lucky and play a game for several hours it could end  up being a lot of actions, including a lot of validation needed to be done on the backend.
 
 Another consideration is that someone could potentially look for the "perfect" seed, if the seed is based on time we might be
 able to put in some safety checks so people don't upload seeds that are like 1 year old and such. But I don't think this will be a big

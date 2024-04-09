@@ -4,22 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "e5e5829a3c5ef310",
+        "id": "8951852febb1e04d",
         "type": "tabs",
         "children": [
           {
-            "id": "eb1b64b7cad90f2b",
+            "id": "15f90eedb9ff2d9c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ideas/Ideas-Layout.md",
+                "file": "Changelog.md",
+                "mode": "source",
+                "source": true
+              }
+            }
+          },
+          {
+            "id": "47607b7053bf791e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -85,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Ideas/Ideas-Layout.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Ideas/Ideas-Layout.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Ideas/Ideas-Layout.md"
+                "file": "Home.md"
               }
             }
           }
@@ -149,38 +162,76 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "eb1b64b7cad90f2b",
+  "floating": {
+    "id": "a37b979b76ba293b",
+    "type": "floating",
+    "children": [
+      {
+        "id": "3e26f37b25ead84f",
+        "type": "window",
+        "children": [
+          {
+            "id": "a9a9dbb4d31b2dd4",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "9a3f6fe0b912a6bb",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Ideas/Ideas-Layout.md",
+                    "mode": "source",
+                    "source": false
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 448,
+        "y": 116,
+        "width": 1024,
+        "height": 800,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "47607b7053bf791e",
   "lastOpenFiles": [
     ".git/index.lock",
-    "Ideas/Ideas-Layout-Skiss.md",
-    "Ideas/Ideas-Layout-Skiss.svg",
-    "Ideas/Ideas-Layout.md",
-    ".git/objects/9e/afc8954534ad7b743620b98e553271405fa46c",
-    ".git/objects/8a/299239716ee043f165ddee8ae0f9cce3bf51ab",
-    ".git/objects/1c/95b12bfac6bbd0633e03a26bcaac5f426364b9",
-    ".git/objects/a8/c8102cc15e95cb54f91aadc97502e1c6479c93",
-    ".git/objects/a8",
-    ".git/objects/e7/c17deb329ea47dd34369f52a269a96767060dc",
-    ".git/objects/22/c1c5dfde7cb05742d3e042fabdf42b362b2283",
-    ".git/objects/55/9b4a8bcb88b056f6ffca60386fc4ae059048f1",
-    ".git/objects/55",
+    "Changelog.md",
+    "Ideas/Ideas-Gamemodes.md",
     "Game-Loop/Game-Loop-Overview.md",
+    "Ideas/Ideas-Backend.md",
+    "Ideas/Ideas-Layout.md",
+    "().md",
+    ".git/objects/84/cc5e90694b22fcdf9e7f0f52872a0731eae105",
+    ".git/objects/5d/4aea4c96959ee69d7d54506e1c98a6bedfab66",
+    ".git/objects/5d",
+    ".git/objects/f8/6499d7601c9591103ad7052cdb7b63add27ab6",
+    ".git/objects/c1/af37bf2c402717425257e3991450516d000849",
+    ".git/objects/60/b86bb4cabde0403f2c149c56a3cd7da19c8e61",
+    ".git/objects/b2/476fd74492d02f4cf649fc9e063e4469107022",
+    ".git/objects/b2",
+    ".git/objects/d2/2367a311e7e91c5ae64e5e0c08975052b5a1ab",
+    "Ideas/Ideas-Layout-Skiss.svg",
+    "_Sidebar.md",
+    "Ideas/layout_idea1.png",
+    "Ideas/Ideas-Layout-Skiss.md",
     "Game-Loop/Game-Loop.excalidraw.md",
     "Game-Loop/Process-Turn.excalidraw.md",
     "Game-Loop/Process-Turn.excalidraw.svg",
     "Game-Loop/Game-Loop.excalidraw.svg",
     "Ideas/Ideas-Layout-.svg",
-    "Ideas/Ideas-Backend.md",
-    "Ideas/Ideas-Gamemodes.md",
-    "_Sidebar.md",
     "Overview.md",
     "Home.md",
-    "Changelog.md",
     "Game Loop/Overview.md",
     "Game Loop/Game_Loop.excalidraw.md",
     "Game Loop/Drawing 2024-04-09 11.37.24.excalidraw.md",
     "Untitled.canvas",
-    "Ideas/.attachments/layout_idea1.png",
     "Game Loop/Process_Turn.excalidraw.md",
     "Pasted image 20231227122641.png",
     "Readme.md"

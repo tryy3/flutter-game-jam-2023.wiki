@@ -1,7 +1,9 @@
 {
-  "alwaysUpdateLinks": true,
+  "alwaysUpdateLinks": false,
   "showInlineTitle": false,
-  "newLinkFormat": "relative",
+  "newLinkFormat": "absolute",
   "useMarkdownLinks": true,
-  "attachmentFolderPath": ".attachments"
+  "attachmentFolderPath": ".attachments",
+  "showUnsupportedFiles": true,
+  "spellcheck": false
 }

@@ -1,13 +1,12 @@
 # Home
-* **[Home](Home.md)**
+* **[[Home|Home]]**
 
 # Game Loop
-* **[Overview](Game-Loop-Overview.md)**
-
+* **[[Overview|Game-Loop-Overview]]**
 # Ideas
-* **[Ideas-Backend](Ideas/Ideas-Backend.md)**
-* **[Ideas-Layout](Ideas/Ideas-Layout.md)**
-* **[Ideas-Gamemodes](Ideas/Ideas-Gamemodes.md)**
+* **[[Backend|Ideas-Backend]]**
+* **[[Layout|Ideas-Layout]]**
+* **[[Gamemodes|Ideas-Gamemodes]]**
 
 # Changelog
-* **[Changelog](Changelog.md)**
+* **[[Changelog|Changelog]]**
