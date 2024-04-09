@@ -18,8 +18,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "7d768135850828be",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Overview.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "473d1621fea2861f",
@@ -99,7 +112,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +129,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Overview.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -139,7 +152,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "Overview.md"
               }
             }
           }
@@ -163,15 +176,20 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "189adeeabb6952b8",
+  "active": "7d768135850828be",
   "lastOpenFiles": [
     ".git/index.lock",
-    "Untitled.md",
     "_Sidebar.md",
-    ".git/objects/fc/7ae0172f1f1f9c1e80da1e318736b272a0be87",
-    ".git/objects/fc",
-    ".git/objects/cc/d2246980c287e5aa05ad8c7cb6fb9f457d138e",
-    ".git/objects/cc/tmp_obj_4cBqjh",
+    "Overview.md",
+    ".git/objects/d8/56d9c5f43a9de67294dc0630a1fdccfd1fbf4d",
+    ".git/objects/d6/f94459b815c8c2da41fcf7f56d1ac030b8ad7f",
+    ".git/objects/d6",
+    ".git/objects/f4/51392372ba948a8f600de32895f0200992390d",
+    ".git/objects/f4",
+    ".git/objects/bd/1712b34f3b177460f36e5d92f1504432ec3d0d",
+    ".git/objects/bd/tmp_obj_XcWtAd",
+    ".git/objects/35/4f02e532db1261fdbcee27780a5634e0ecec62",
+    ".git/objects/bc/4003e092bae501650e0364a0eb87dd27a64d0a",
     "Home.md",
     "Gamemodes.md",
     "Changelog.md",
@@ -180,11 +198,6 @@
     "Game-Loop/Game-Loop.excalidraw.md",
     "Game-Loop/Overview.md",
     "Game-Loop/Process-Turn.excalidraw.md",
-    "Untitled",
-    ".git/objects/04/0fc7bd466e35cf26d25c15d8904198b1f5df2a",
-    ".git/objects/04",
-    ".git/objects/a4/31d851d8474dcfa7758a1a47fb6d3a2f27965a",
-    ".git/objects/29/5f7065decbf1b3d797a11091f8c9eaaf520495",
     "Game Loop/Overview.md",
     "Game Loop/Game_Loop.excalidraw.md",
     "Game Loop/Drawing 2024-04-09 11.37.24.excalidraw.md",
