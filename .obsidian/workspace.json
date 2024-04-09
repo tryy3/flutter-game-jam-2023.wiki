@@ -11,9 +11,11 @@
             "id": "189adeeabb6952b8",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Game-Loop/Process-Turn.excalidraw.md"
+                "file": "_Sidebar.md",
+                "mode": "source",
+                "source": false
               }
             }
           }
@@ -97,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Game-Loop/Process-Turn.excalidraw.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,7 +116,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Game-Loop/Process-Turn.excalidraw.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -137,7 +139,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Game-Loop/Process-Turn.excalidraw.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -161,33 +163,34 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "913d9f569004dc42",
+  "active": "189adeeabb6952b8",
   "lastOpenFiles": [
     ".git/index.lock",
-    ".git/objects/ec/c5868cda0e734e275ae6ce5ee9bf1bd1d10406",
-    ".git/objects/a1/a64857ed54ccfb9ef776fb8678e09fd3aa996d",
-    ".git/objects/e9/9698f29ab6eb94e1ba4d3dc5d6772764301db4",
-    ".git/objects/e9",
-    ".git/objects/46/a071a3d70200ad3d2dc06be0e817e3533e77d1",
-    ".git/objects/46",
-    ".git/objects/c9/0ddef79a6a48ee1d3ada49d5cd5d75acace5a3",
-    ".git/objects/c9",
-    ".git/objects/59/6067ad314f80e4cdf95be90b5362c5c710529c",
-    ".git/objects/59",
-    "Game-Loop/Game-Loop.excalidraw.md",
-    "Game Loop/Overview.md",
-    "Game-Loop/Process-Turn.excalidraw.md",
-    "Game-Loop/Overview.md",
-    "Game Loop/Game_Loop.excalidraw.md",
-    "Game Loop/Drawing 2024-04-09 11.37.24.excalidraw.md",
-    "Changelog.md",
-    "Layout.md",
-    "Untitled.canvas",
     "Untitled.md",
-    ".attachments/layout_idea1.png",
-    "Game Loop/Process_Turn.excalidraw.md",
+    "_Sidebar.md",
+    ".git/objects/fc/7ae0172f1f1f9c1e80da1e318736b272a0be87",
+    ".git/objects/fc",
+    ".git/objects/cc/d2246980c287e5aa05ad8c7cb6fb9f457d138e",
+    ".git/objects/cc/tmp_obj_4cBqjh",
     "Home.md",
     "Gamemodes.md",
+    "Changelog.md",
+    "Layout.md",
+    "Backend.md",
+    "Game-Loop/Game-Loop.excalidraw.md",
+    "Game-Loop/Overview.md",
+    "Game-Loop/Process-Turn.excalidraw.md",
+    "Untitled",
+    ".git/objects/04/0fc7bd466e35cf26d25c15d8904198b1f5df2a",
+    ".git/objects/04",
+    ".git/objects/a4/31d851d8474dcfa7758a1a47fb6d3a2f27965a",
+    ".git/objects/29/5f7065decbf1b3d797a11091f8c9eaaf520495",
+    "Game Loop/Overview.md",
+    "Game Loop/Game_Loop.excalidraw.md",
+    "Game Loop/Drawing 2024-04-09 11.37.24.excalidraw.md",
+    "Untitled.canvas",
+    ".attachments/layout_idea1.png",
+    "Game Loop/Process_Turn.excalidraw.md",
     "Pasted image 20231227122641.png",
     "Readme.md"
   ]
