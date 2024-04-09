@@ -4,46 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "621dcb88fbe7c913",
+        "id": "e7934e1cf863437a",
         "type": "tabs",
         "children": [
           {
-            "id": "189adeeabb6952b8",
+            "id": "eb1b64b7cad90f2b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Game-Loop/Game-Loop-Overview.md",
                 "mode": "source",
                 "source": false
               }
-            }
-          },
-          {
-            "id": "7d768135850828be",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Overview.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "473d1621fea2861f",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "991a05142b4fcde9",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {}
             }
           }
         ]
@@ -112,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Overview.md",
+                "file": "Game-Loop/Game-Loop-Overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -129,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Overview.md",
+                "file": "Game-Loop/Game-Loop-Overview.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -152,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Overview.md"
+                "file": "Game-Loop/Game-Loop-Overview.md"
               }
             }
           }
@@ -176,27 +149,27 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "7d768135850828be",
+  "active": "eb1b64b7cad90f2b",
   "lastOpenFiles": [
     ".git/index.lock",
+    "Game-Loop/Game-Loop.excalidraw.md",
+    "Game-Loop/Game-Loop-Overview.md",
     "_Sidebar.md",
     "Overview.md",
-    ".git/objects/d8/56d9c5f43a9de67294dc0630a1fdccfd1fbf4d",
-    ".git/objects/d6/f94459b815c8c2da41fcf7f56d1ac030b8ad7f",
-    ".git/objects/d6",
-    ".git/objects/f4/51392372ba948a8f600de32895f0200992390d",
-    ".git/objects/f4",
-    ".git/objects/bd/1712b34f3b177460f36e5d92f1504432ec3d0d",
-    ".git/objects/bd/tmp_obj_XcWtAd",
-    ".git/objects/35/4f02e532db1261fdbcee27780a5634e0ecec62",
-    ".git/objects/bc/4003e092bae501650e0364a0eb87dd27a64d0a",
+    ".git/objects/a3/4362afbfa61c5aaec1c1f08066e89af34c8c79",
+    ".git/objects/a3",
+    ".git/objects/7a/38576e1c571fa19375037af078d891e43932ec",
+    ".git/objects/38/0d2dbf91928e279bbbc879a554708f36856632",
+    ".git/objects/38",
+    ".git/objects/83/18c86b357b6ddbf674ad238b8745d2781cab4b",
+    ".git/objects/74/e1cb3d76857dca57e1c7c155d9813a65e28c36",
+    ".git/objects/74/tmp_obj_qZGFIx",
+    ".git/objects/74",
     "Home.md",
     "Gamemodes.md",
     "Changelog.md",
     "Layout.md",
     "Backend.md",
-    "Game-Loop/Game-Loop.excalidraw.md",
-    "Game-Loop/Overview.md",
     "Game-Loop/Process-Turn.excalidraw.md",
     "Game Loop/Overview.md",
     "Game Loop/Game_Loop.excalidraw.md",
