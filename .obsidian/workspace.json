@@ -11,28 +11,13 @@
             "id": "15f90eedb9ff2d9c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "Changelog.md",
-                "mode": "source",
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "47607b7053bf791e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
+                "file": "Game-Loop/Game-Loop.excalidraw.md"
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,7 +83,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Game-Loop/Game-Loop.excalidraw.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +100,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Game-Loop/Game-Loop.excalidraw.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +123,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Game-Loop/Game-Loop.excalidraw.md"
               }
             }
           }
@@ -162,76 +147,39 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "floating": {
-    "id": "a37b979b76ba293b",
-    "type": "floating",
-    "children": [
-      {
-        "id": "3e26f37b25ead84f",
-        "type": "window",
-        "children": [
-          {
-            "id": "a9a9dbb4d31b2dd4",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "9a3f6fe0b912a6bb",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Ideas/Ideas-Layout.md",
-                    "mode": "source",
-                    "source": false
-                  }
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 448,
-        "y": 116,
-        "width": 1024,
-        "height": 800,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "47607b7053bf791e",
+  "active": "15f90eedb9ff2d9c",
   "lastOpenFiles": [
-    ".git/index.lock",
-    "Changelog.md",
-    "Ideas/Ideas-Gamemodes.md",
-    "Game-Loop/Game-Loop-Overview.md",
-    "Ideas/Ideas-Backend.md",
     "Ideas/Ideas-Layout.md",
-    "().md",
-    ".git/objects/84/cc5e90694b22fcdf9e7f0f52872a0731eae105",
-    ".git/objects/5d/4aea4c96959ee69d7d54506e1c98a6bedfab66",
-    ".git/objects/5d",
-    ".git/objects/f8/6499d7601c9591103ad7052cdb7b63add27ab6",
-    ".git/objects/c1/af37bf2c402717425257e3991450516d000849",
-    ".git/objects/60/b86bb4cabde0403f2c149c56a3cd7da19c8e61",
-    ".git/objects/b2/476fd74492d02f4cf649fc9e063e4469107022",
-    ".git/objects/b2",
-    ".git/objects/d2/2367a311e7e91c5ae64e5e0c08975052b5a1ab",
-    "Ideas/Ideas-Layout-Skiss.svg",
-    "_Sidebar.md",
-    "Ideas/layout_idea1.png",
+    ".git/index.lock",
+    "Game-Loop/Game-Loop-Overview.md",
+    ".git/objects/45/b78ab93238e9ecd35d58a94b42b4edca054188",
+    ".git/objects/45/tmp_obj_H3wV5t",
+    ".git/objects/45",
+    ".git/objects/04/176fe4efd6001c0f928c19ef5acb0ecafe887b",
+    ".git/objects/04/tmp_obj_V2Dnfn",
     "Ideas/Ideas-Layout-Skiss.md",
+    "Home.md",
+    "Untitled.canvas",
     "Game-Loop/Game-Loop.excalidraw.md",
+    "Ideas/Ideas-Layout-Skiss.svg",
+    "Ideas/Ideas-Backend.md",
+    "Changelog.md",
+    "_Sidebar.md",
+    "Ideas/Ideas-Gamemodes.md",
+    ".obsidian/graph.json",
+    "Game-Loop/Game-Loop.excalidraw.svg",
+    ".git/objects/ad/3ce3a9f5518fbd5730810026f05a49976980ba",
+    ".git/objects/ad",
+    ".git/objects/5b/d4f9d207c27cb02393c65182d38e6f94263bb6",
+    "().md",
+    "Ideas/layout_idea1.png",
     "Game-Loop/Process-Turn.excalidraw.md",
     "Game-Loop/Process-Turn.excalidraw.svg",
-    "Game-Loop/Game-Loop.excalidraw.svg",
     "Ideas/Ideas-Layout-.svg",
     "Overview.md",
-    "Home.md",
     "Game Loop/Overview.md",
     "Game Loop/Game_Loop.excalidraw.md",
     "Game Loop/Drawing 2024-04-09 11.37.24.excalidraw.md",
-    "Untitled.canvas",
     "Game Loop/Process_Turn.excalidraw.md",
     "Pasted image 20231227122641.png",
     "Readme.md"
